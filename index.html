@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript</title>
+     <!-- fonts-link -->
+      <!-- fontawesome -->
+    <link rel="stylesheet" href="fontawesome-free-7.1.0-web/css/all.min.css">
+    <!-- css-link -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+</head>
+<body>
+    <section>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <!-- ex-1 -->
+                    <div class="border-bottom">
+                        <h1>Click the button to show date</h1>
+                    <button onclick="showDate()" class="btn btn-success" type="button" id="btn-show">Show Date</button>
+                    <h3 id="sd"></h3>
+                    </div>
+
+
+                    <!-- ex-2 -->
+                   <div class="border-bottom">
+                    <h2>Click the button to show date</h2>
+                    <button onclick="showDate2()" class="btn btn-primary" type="button" id="btn-show">Show Date</button>
+                    <h3 id="sdate">The date is...</h3>
+                   </div> 
+
+                    <!-- ex-3 -->
+                   <div class="border-bottom">
+                    <h2>Click the button to show Text</h2>
+                    <button onclick="showTxt()" class="btn btn-danger" type="button" id="btn-show">Show Text</button>
+                    <h3 id="stext">The massage is...</h3>
+                   </div>
+
+                   <!-- ex-4 -->
+                    <div class="border-bottom">
+                        <h2>Click the button to on/off the bulb</h2>
+                        <button type="button" class="btn btn-dark" onclick="bulbOn()">Bulb On</button>
+                        <button type="button" class="btn btn-dark" onclick="bulbOff()">Bulb Off</button>
+
+                        <img id="bulb" src="img/off.gif" alt="js">
+                    </div>
+
+                    <!-- ex-5 -->
+                   <div class="border-bottom">
+                    <h2>Click the button to show Text</h2>
+                    <button onclick="changeStyle()" class="btn btn-info" type="button" id="btn-show">Show Text</button>
+                    <h3 id="style">The change is...</h3>
+                   </div>
+
+                   <!-- ex-6 -->
+                    <div class="border-bottom">
+                        <h2>Click the button to on/off the bulb</h2>
+                        <button type="button" class="btn btn-dark" onmouseover="" onclick="showText()">Show</button>
+                        <button type="button" class="btn btn-dark" onmouseover="" onclick="hideText()">Hide</button>
+                        <h3 id="s-h">The change is...</h3>
+
+                </div>
+
+                <!-- ex-7 -->
+                <div class="border-bottom">
+                    <h2>click the button to show/hide the text using document.write</h2>
+                    <button class="btn btn-warning" onclick="dWrite()">Document.write</button>
+                   <img src="img/blog2.jpg" alt="js" onclick="dWrite()">
+                </div>
+
+                <!-- ex8 -->
+                 <div class="border-bottom">
+                    <h2>click the button to show/hide the text using window.alert and console.log</h2>
+                    <button class="btn btn-danger" onclick="walert()">Window.Alert</button>
+                    <button class="btn btn-danger" onclick="cLog()">console.log</button>
+                </div>
+
+                <!-- ex9 -->
+                 <div class="border-bottom">
+                    <h2>click the button to print this page </h2>
+                    <button class="btn btn-dark" onclick="wPrint()">Print this page</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/jquery-4.0.0.min.js"></script>
+    <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/script.js"></script>
+</html>
